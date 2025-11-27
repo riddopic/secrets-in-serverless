@@ -1,5 +1,5 @@
 {
   "dependencies": {
-    "@google-cloud/kms": "1.0.x"
+    "@google-cloud/kms": "5.2.x"
   }
 }
